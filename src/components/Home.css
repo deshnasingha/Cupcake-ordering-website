@@ -1,0 +1,39 @@
+.header {
+    text-align: center;
+    color: rgb(84, 16, 16);
+    font-family: 'Times New Roman';
+    font-style: italic;
+    font-weight: "bold";
+    text-decoration: underline;
+    text-decoration-color: lightblue;
+    ;
+}
+
+.ag-theme-quartz .ag-cell {
+    color: rgb(84, 16, 16) !important;
+    font-family: 'Times New Roman', serif !important;
+    text-align: left !important;
+}
+
+.ag-theme-quartz .ag-header-cell-text {
+    color: rgb(157, 13, 83) !important;
+    font-family: 'Times New Roman', serif !important;
+    font-weight: bold !important;
+}
+
+.ag-theme-quartz .ag-header-cell{
+    background-color: rgb(255, 182, 193) !important;
+    border-radius: 5px !important;
+   
+}
+
+.input-field{
+    border: 1px solid blue;
+    border-radius: 5px;
+    background: rgb(187, 225, 237);
+    padding: 5px;
+}
+
+.input-field:focus {
+    border: 2px solid pink;  
+}
